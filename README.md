@@ -1,4 +1,4 @@
-# Hi, I'm Nithish7680
+# Hi, I'm Nithish Kumar
 
 I build AI agents for small businesses: WhatsApp chatbots, voice bots and the automation around them.
 
